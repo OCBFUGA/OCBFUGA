@@ -10,6 +10,7 @@ Building practical open-source tools for **AI Agent Reliability, Prompt-Injectio
 ### 🛡️ [CosmoCore Eval](https://github.com/OCBFUGA/cosmocore-eval) — AI Agent Reliability & Security Toolkit
 Zero-dependency Python CLI to stress-test LLMs & live chatbots (**OpenAI, Gemini, Ollama, Custom Webhooks**) against hallucinations, noisy inputs, logic bugs, and prompt-injection attacks — with executive HTML audit reports and CI quality gates.
 - 🌐 **Live Demo & Before/After Audit Reports:** https://ocbfuga.github.io/cosmocore-eval/
+- ⚡ **Pro Industry Pack (100 Red-Team & Compliance Tests):** https://janioribeiro.gumroad.com/l/emymna
 
 ### 📡 [Janus-Acoustic-PBAT](https://github.com/OCBFUGA/Janus-Acoustic-PBAT) — Encrypted Air-Gap Acoustic Modem
 Transmit authenticated, encrypted data packets over sound waves (audible or near-ultrasonic 17–19 kHz) using LFM sonar chirps, keyed Frequency-Hopping FSK (FHSS), SHA256-CTR + HMAC-SHA256 + CRC32 — zero external Python dependencies.
