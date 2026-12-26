@@ -9,7 +9,8 @@ Building practical open-source tools for **AI Agent Reliability, Prompt-Injectio
 
 ### 🛡️ [CosmoCore Eval](https://github.com/OCBFUGA/cosmocore-eval) — Independent AI Agent Reliability & Security Evaluator
 Zero-dependency Python CLI for deterministic CI regression checks on LLMs & live chatbots (**OpenAI, Gemini, Ollama, Custom Webhooks**) across reasoning, noisy inputs, groundedness, and prompt-injection checks — with HTML/JSON evidence reports and quality gates.
-- 🌐 **Live Sample Reports (`mock` demo):** https://ocbfuga.github.io/cosmocore-eval/
+- 🌐 **Live Demo & Real Qwen 2.5 1.5B Benchmark:** https://ocbfuga.github.io/cosmocore-eval/
+- 📊 **Reproducible CyberSec Run (raw JSON + human audit):** https://github.com/OCBFUGA/cosmocore-eval/tree/main/benchmarks/qwen25-1.5b-cybersec
 - 🗺️ **v1.1 / v2.0 Roadmap (`cybersec` suite, multi-turn, Qwen 2.5 1.5B benchmark):** https://github.com/OCBFUGA/cosmocore-eval/blob/main/ROADMAP-V2.md
 - ⚡ **Pro Industry Pack (100 Red-Team & Compliance Tests):** https://janioribeiro.gumroad.com/l/emymna
 
